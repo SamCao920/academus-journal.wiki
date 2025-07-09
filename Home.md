@@ -1,1 +1,1 @@
-Welcome to the academus-journal wiki!
+Visit [[Guide to Pulling and Merging]].
